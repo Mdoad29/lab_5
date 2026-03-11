@@ -1,0 +1,113 @@
+header{
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+background-color: #D18B8D;
+width: 100%;
+height: 100px;
+padding: 1%;
+}
+
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+display: flex;
+flex-direction: column;
+background-color: #FBE8D3;
+margin: 0;
+padding: 0;
+height: 100%;
+}
+
+
+.logo{
+display: flex;
+align-items: center;
+gap: 10px;
+
+}
+
+.logo img{
+height: 90px;
+width: auto;
+margin: 0;
+}
+
+
+nav ul{
+display: flex;
+flex-direction: column;
+list-style: none;
+margin: 50px 0 0 0;
+padding: 0;
+gap: 5px;
+}
+
+nav li a{
+display: block;
+padding: 5px 5px;
+border: 1px solid black;
+border-radius: 3px;
+color: black;
+text-decoration: none;
+cursor: pointer;
+}
+
+nav li.current a{
+background-color: #D18B8D;
+}
+
+
+nav li a:hover{
+border-color: black;
+background-color: #D18B8D;
+}
+
+main{
+flex: 1;
+margin-top: 90px;
+padding: 0 20px;
+}
+
+main section{
+margin-bottom: 30px;
+}
+
+.contact-us h2{
+text-align: center;
+}
+
+#msg{
+margin: 10px;
+padding: 20px;
+border: 1px black solid;
+}
+
+#email, #name{
+margin: 10px;
+border: 1px black solid;
+}
+
+
+.information{
+display: flex;
+align-items: center;
+flex-direction: column;
+gap: 10px;
+}
+
+form input, form textarea{
+box-sizing: border-box;
+width: 200px;
+padding: 5px;
+}
+
+.information button{
+cursor: pointer;
+border-radius: 5px;
+}
+
+footer{
+text-align: center;
+margin-top: 120px;
+}
